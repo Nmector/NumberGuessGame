@@ -23,14 +23,23 @@ while(1)
 else if(choice == 1)
 {
     int secret = rand() % 10 + 1;
+    char input[10];
     int guess;
 
     printf("Guess a number between 1 and 10\n");
 
     while(1)
     {
-        printf("Enter guess: ");
-        scanf("%d", &guess);
+        printf("Enter guess (or q to quit): ");
+    scanf("%s", input);
+
+    if(strcmp(input,"q") == 0)
+    {
+        printf("Game ended\n");
+        break;
+    }
+
+guess = atoi(input);
 
         if(guess < secret)
             printf("Too low\n");
