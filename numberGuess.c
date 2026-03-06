@@ -7,10 +7,19 @@
 
 int main()
 {
+int choice;
 
+while(1)
+{
+    printf("\n1. Play Game\n");
+    printf("2. Change Max Number\n");
+    printf("3. Quit\n");
+
+    scanf("%d", &choice);
+}
 }
 
-/*2. Generate random number between 1 and max value
+/*
 
 3. If user chooses play:
     ask user to guess number
