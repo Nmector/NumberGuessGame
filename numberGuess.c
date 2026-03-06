@@ -7,6 +7,16 @@
 
 int main()
 {
+ srand(time(NULL));
+ int maxNumber = 10;
+
+FILE *file = fopen("save_user_max_number.txt", "r");
+
+if(file != NULL)
+{
+    fscanf(file,"%d",&maxNumber);
+    fclose(file);
+}
 int choice;
 
 while(1)
