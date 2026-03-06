@@ -75,6 +75,9 @@ else if(choice == 2)
         printf("Max number updated to %d\n", max);
     else
         printf("Invalid number\n");
+FILE *file = fopen("save_user_max_number.txt", "w");
+fprintf(file,"%d", max);
+fclose(file);
 }
 }
 
