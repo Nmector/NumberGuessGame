@@ -14,8 +14,12 @@ while(1)
     printf("\n1. Play Game\n");
     printf("2. Change Max Number\n");
     printf("3. Quit\n");
-
-    scanf("%d", &choice);
+    printf("Enter choice: ");scanf("%d", &choice);
+    if(choice == 3)
+{
+    printf("Thank you for playing!\n");
+    break;
+}
 }
 }
 
