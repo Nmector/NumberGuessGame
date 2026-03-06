@@ -52,6 +52,30 @@ guess = atoi(input);
         }
     }
 }
+else if(choice == 2)
+{
+    int max;
+
+    printf("Enter new max number: ");
+    scanf("%d", &max);
+
+    if(max > 0)
+        printf("Max number updated to %d\n", max);
+    else
+        printf("Invalid number\n");
+}
+else if(choice == 2)
+{
+    int max;
+
+    printf("Enter new max number: ");
+    scanf("%d", &max);
+
+    if(max > 0)
+        printf("Max number updated to %d\n", max);
+    else
+        printf("Invalid number\n");
+}
 }
 
 }
