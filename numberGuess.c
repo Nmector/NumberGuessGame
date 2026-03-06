@@ -1,14 +1,16 @@
-/*
-Number Guessing Game
 
-Outline:
+//Number Guessing Game//
 
-1. Display menu:
-    1 - Play game
-    2 - Change max number
-    3 - Quit
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
 
-2. Generate random number between 1 and max value
+int main()
+{
+
+}
+
+/*2. Generate random number between 1 and max value
 
 3. If user chooses play:
     ask user to guess number
